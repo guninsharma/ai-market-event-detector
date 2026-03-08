@@ -124,6 +124,22 @@ Downloadable PDF Report
 * Google Gemini API
 
 ---
+## Model Approach
+
+This project uses Isolation Forest to detect abnormal price movements based on 
+daily returns and volume changes.
+
+Isolation Forest was chosen because it performs well for unsupervised anomaly 
+detection and does not require labeled market events.
+
+Key features used:
+- Daily returns
+- Volume change
+
+Future improvements may include comparing additional anomaly detection methods 
+such as Local Outlier Factor (LOF) or autoencoder-based models.
+
+---
 
 # Installation
 
